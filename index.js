@@ -89,7 +89,7 @@ async function connectToWA() {
 
       const up = `Congrat!..GBSL BOT connected ✅\n\nPREFIX: ${prefix}`;
       await danuwa.sendMessage(ownerNumber[0] + "@s.whatsapp.net", {
-        image: { url: `https://github.com/DANUWA-MD/DANUWA-MD/blob/main/images/DANUWA-MD.png?raw=true` },
+        image: { url: `https://github.com/manlegend1/GBSL-BOT/blob/main/Images/gbsl_bot_logo.png?raw=true` },
         caption: up
       });
 
